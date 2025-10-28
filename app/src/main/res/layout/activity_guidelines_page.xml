@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D1EEF2"
+    android:id="@+id/main"
+    tools:context=".Guidelines_page">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                >
+
+                <ImageButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:src="@drawable/outline_arrow_back_24"
+                    android:background="#D1EEF2"
+                    android:layout_marginEnd="10dp"
+                    />
+                <!-- Title -->
+                <TextView
+                    android:id="@+id/titleTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Drukfunding Guidelines"
+                    android:textStyle="bold"
+                    android:textSize="25sp"
+                    android:textColor="#333333"
+                    android:gravity="center"
+                   />
+            </LinearLayout>
+
+            <!-- Introduction -->
+            <TextView
+                android:id="@+id/introTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome to our platform! These guidelines are designed to foster a safe, transparent, and supportive crowdfunding environment tailored for the unique spirit of Bhutan. We encourage projects that align with the principles of Gross National Happiness (GNH) and benefit our communities. By using this platform, you agree to abide by these principles."
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="24dp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- Section: Project Eligibility -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. Project Eligibility"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#004D40"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/guideline_eligibility"
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="16dp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- Section: Transparency and Accountability -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2. Transparency and Accountability"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#004D40"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/guideline_transparency"
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="16dp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- Section: Prohibited Projects -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3. Prohibited Projects"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#004D40"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/guideline_prohibited"
+                android:textSize="18sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="16dp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- Section: Community and Respect -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4. Community and Respect"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#004D40"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/guideline_community"
+                android:textSize="20sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="16dp"
+                android:lineSpacingExtra="4dp"/>
+
+            <!-- Call to Action -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Thank you for being a part of our community. Together, we can make a difference!"
+                android:textSize="18sp"
+                android:textStyle="italic"
+                android:textColor="#777777"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

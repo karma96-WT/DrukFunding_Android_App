@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690870394628",
+    "project_id": "drukfunding",
+    "storage_bucket": "drukfunding.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690870394628:android:66308158aa9bc65716ba51",
+        "android_client_info": {
+          "package_name": "com.example.crowdfundingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLeAVBOdwBew7rGMQHk2w0xucIi-E3ECw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

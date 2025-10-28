@@ -1,0 +1,11 @@
+<resources>
+    <string-array name="bank_options">
+        <item>Select Bank...</item>
+        <item>Bank of Bhutan (BoB)</item>
+        <item>Bhutan National Bank (BNB)</item>
+        <item>Bhutan Development Bank (BDB)</item>
+        <item>Tashi Bank (TBank)</item>
+        <item>Druk Kedu Bank (DK Bank)</item>
+        <item>Punjab National Bank (PNB)</item>
+    </string-array>
+</resources>

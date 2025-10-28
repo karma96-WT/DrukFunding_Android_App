@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D1EEF2"
+    android:padding="10dp"
+    tools:context=".FAQs">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            >
+
+            <ImageButton
+                android:id="@+id/backBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_arrow_back_24"
+                android:background="#D1EEF2"
+                android:layout_marginEnd="10dp"
+                />
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Frequently Asked Questions"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="#333333"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 1 -->
+        <LinearLayout
+            android:id="@+id/faqItem1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="What is the purpose of this crowdfunding platform?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This platform is designed to connect project creators in Bhutan with supporters worldwide, fostering projects that align with the principles of Gross National Happiness (GNH) and contribute positively to our society."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 2 -->
+        <LinearLayout
+            android:id="@+id/faqItem2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How can I start a project?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="To start a project, you must first create an account and then submit a detailed proposal outlining your project's goals, budget, and how it aligns with GNH principles. Our team will review your submission before it goes live."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 3 -->
+        <LinearLayout
+            android:id="@+id/faqItem3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="What types of projects are prohibited?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Prohibited projects include those for illegal activities, hate speech, discrimination, or personal financial speculation. All projects must align with our ethical guidelines."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 4 -->
+        <LinearLayout
+            android:id="@+id/faqItem4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Is there a fee to use this platform?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The platform charges a small service fee on successfully funded projects to cover operational costs, payment processing, and ongoing support for our community. The fee percentage is clearly stated during the project submission process."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 5 -->
+        <LinearLayout
+            android:id="@+id/faqItem5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How do I donate to a project?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You can donate to a project by selecting the amount you wish to contribute and choosing your preferred payment method. All payment transactions are secure and handled by our trusted partners."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 6 -->
+        <LinearLayout
+            android:id="@+id/faqItem6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="What happens if a project doesn't meet its funding goal?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Our platform operates on an 'all-or-nothing' funding model. If a project does not reach its goal by the deadline, all pledged funds are returned to the supporters. No funds are transferred to the project creator."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 7 -->
+        <LinearLayout
+            android:id="@+id/faqItem7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How are funds disbursed to project creators?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Once a project successfully meets its funding goal, the funds are collected, and after deducting the platform's service fee, the remaining amount is disbursed to the project creator's designated bank account."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 8 -->
+        <LinearLayout
+            android:id="@+id/faqItem8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Can I edit my project after it's live?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You can make minor edits to your project page, such as adding updates or photos. However, significant changes to the project's goal or purpose are not permitted after it has gone live to ensure transparency for supporters."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 9 -->
+        <LinearLayout
+            android:id="@+id/faqItem9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How can I track a project's progress?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Project creators are required to provide regular updates on their campaign page. You can also follow the project to receive notifications about new updates and its funding status."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- FAQ Item 10 -->
+        <LinearLayout
+            android:id="@+id/faqItem10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_faq_item"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/question10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="What if I have another question?"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333333" />
+            <TextView
+                android:id="@+id/answer10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Please visit our 'Contact Us' page to get in touch with our support team. We're here to help with any questions or concerns you may have."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

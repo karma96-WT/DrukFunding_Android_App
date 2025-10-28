@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Crowd Funding App</string>
+    <string name="guideline_eligibility">
+        •   Align with GNH: Projects should promote one of the four pillars of Gross National Happiness: sustainable and equitable socio-economic development; preservation and promotion of culture; conservation of the environment; and good governance.
+        \n\n•   Clear Goal: Your project must have a clear, achievable goal with a well-defined budget and timeline.
+        \n\n•   Bhutanese Focus: While international projects are welcome, priority is given to initiatives that directly benefit the Bhutanese community and economy.
+    </string>
+    <string name="guideline_transparency">
+        •   Full Disclosure: Be transparent about your project, your team, and how the funds will be used.
+        \n\n•   Regular Updates: Provide regular updates to your supporters on the progress of your project and the utilization of the funds.
+        \n\n•   Accurate Reporting: Funds must be used exclusively for the purpose stated in your project description. Misuse of funds will result in removal from the platform.
+    </string>
+    <string name="guideline_prohibited">
+        •   Illegal Activities: Campaigns for illegal goods or services are strictly forbidden.
+        \n\n•   Hate and Discrimination: Projects that promote hate speech, discrimination, or violence against any individual or group based on race, ethnicity, religion, or any other characteristic will be immediately removed.
+        \n\n•   Personal Financial Gain: Projects that are solely for personal profit or financial speculation are not permitted.
+    </string>
+    <string name="guideline_community">
+        •   Respectful Communication: Maintain a respectful and positive tone in all communications with supporters and the wider community.
+        \n\n•   No Harassment: Harassment, bullying, or any form of disrespectful behavior will not be tolerated.
+        \n\n•   Feedback is Welcome: We encourage you to engage with your supporters and consider their feedback to improve your project.
+    </string>
+</resources>

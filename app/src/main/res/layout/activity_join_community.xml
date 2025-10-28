@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    tools:context=".JoinCommunity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join Our Community"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Become a part of our growing family! Connect with project creators, supporters, and enthusiasts to stay updated on the latest projects and discussions."
+            android:textSize="18sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"
+            android:lineSpacingExtra="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <!-- Facebook Icon Button -->
+            <ImageButton
+                android:id="@+id/facebookButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/rounded_social_icon"
+                android:contentDescription="Facebook"
+                android:src="@drawable/ic_facebook"
+                android:scaleType="fitCenter"
+                android:padding="12dp" />
+
+            <!-- Twitter Icon Button -->
+            <ImageButton
+                android:id="@+id/twitterButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/rounded_social_icon"
+                android:contentDescription="Twitter"
+                android:src="@drawable/ic_twitter"
+                android:scaleType="fitCenter"
+                android:padding="12dp" />
+
+            <!-- Instagram Icon Button -->
+            <ImageButton
+                android:id="@+id/instagramButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/rounded_social_icon"
+                android:contentDescription="Instagram"
+                android:src="@drawable/ic_instagram"
+                android:scaleType="fitCenter"
+                android:padding="12dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We look forward to seeing you there!"
+            android:textSize="18sp"
+            android:textColor="#777777"
+            android:textStyle="italic"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/closeFab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|top"
+        android:layout_margin="16dp"
+        app:srcCompat="@drawable/ic_close"
+        app:tint="@color/black"
+        android:contentDescription="Close page" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
